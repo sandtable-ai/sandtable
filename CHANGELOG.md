@@ -8,6 +8,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/2.0.0/),
 
 ## [Unreleased]
 
+### Fixed
+
+- `docs/guides/claude-code-plugin.mdx`: the note that pnpm installs releases a day old now says `pnpm dlx sandtable-ai`, with or without `@latest`, has the same delay. It runs the release before for about a day, until both pnpm's minimum release age and its dlx cache (`dlxCacheMaxAge`) allow the new one, and `pnpm dlx sandtable-ai@<version>` gets the newest ([#489](https://github.com/sandtable-ai/sandtable/issues/489)).
+
 ## [1.5.1] - 2026-11-09
 
 A patch release with one security fix: text from an agent, a simulated caller, a platform's call, a results file or a drafted domain can no longer write escape sequences to your terminal, so upgrade if you run `serve` behind a tunnel or read results files you didn't write.
